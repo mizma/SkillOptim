@@ -1,0 +1,15 @@
+skill,level,cost,STR,CR,CD,DMG_MULT
+Fireball,0,0,0,0,0,0
+Fireball,1,1,5,0.02,0,0
+Fireball,2,1,8,0.03,0,0
+Fireball,3,1,12,0.04,0.05,0
+Fireball,4,1,15,0.05,0.10,0
+Fireball,5,1,18,0.06,0.15,0
+Fireball,6,1,22,0.07,0.20,0
+IceShard,0,0,0,0,0,0
+IceShard,1,1,0,0.03,0,0
+IceShard,2,1,0,0.05,0,0
+IceShard,3,1,0,0.07,0,0
+IceShard,4,1,0,0.09,0,0
+IceShard,5,1,0,0.11,0,0
+IceShard,6,1,0,0.13,0,0.01
