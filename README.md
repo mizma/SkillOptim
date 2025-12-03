@@ -23,7 +23,7 @@ Installation
 No Release yet.
 
 ~~~shell
-> pip install skilloptim
+> pipx install skilloptim
 ~~~
 
 Usage
